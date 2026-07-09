@@ -4,7 +4,7 @@ An interactive Three.js visualization of a three-axis gimbal system demonstratin
 
 ## Demo
 
-🔗
+🔗 https://gimbal-viz.vercel.app/
 
 ## Preview
 
