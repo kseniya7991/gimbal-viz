@@ -1,5 +1,4 @@
 import * as THREE from "three";
-import { BufferGeometryUtils } from "three/examples/jsm/Addons.js";
 
 const RING_THICKNESS = 0.05;
 

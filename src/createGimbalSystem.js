@@ -1,5 +1,5 @@
 import * as THREE from "three";
-import { GLTFLoader } from "three/examples/jsm/Addons.js";
+import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { createGimbleRing } from "./createGimbleRing";
 
 const RING_BASE_RADIUS = 1.5;
